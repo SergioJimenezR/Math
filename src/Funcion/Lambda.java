@@ -1,4 +1,4 @@
-package Función;
+package Funcion;
 
 import java.util.function.Function;
 

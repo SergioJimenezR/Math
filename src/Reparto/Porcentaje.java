@@ -14,7 +14,7 @@ public class Porcentaje {
 	public static double[] reparto(double notaReal, double[] porcentajes) {
 		double[] result = new double[porcentajes.length];
 		for (int i = 0; i < result.length; i++)
-			result[i] = Parseo.Números.truncate(notaReal * porcentajes.length * porcentajes[i] / 100, 2);
+			result[i] = Parseo.Numeros.truncate(notaReal * porcentajes.length * porcentajes[i] / 100, 2);
 		return result;
 	}
 
